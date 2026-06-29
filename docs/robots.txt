@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hrmsway.github.io/aws-bangla-docs/sitemap.xml

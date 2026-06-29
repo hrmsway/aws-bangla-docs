@@ -1,0 +1,88 @@
+site_name: AWS শূন্য থেকে অ্যাডভান্স — বাংলা ডকুমেন্টেশন
+site_description: একদম beginner থেকে advanced পর্যন্ত Amazon Web Services (AWS) শেখার সম্পূর্ণ বাংলা গাইড — Console step, AWS CLI উদাহরণ, real-world use case, best practices ও interview টিপস সহ।
+site_author: hrmsway
+# ponytail: update to your custom domain or username.github.io path if it changes
+site_url: https://hrmsway.github.io/aws-bangla-docs/
+repo_url: https://github.com/hrmsway/aws-bangla-docs
+repo_name: hrmsway/aws-bangla-docs
+edit_uri: edit/main/
+copyright: © hrmsway — AWS বাংলা ডকুমেন্টেশন
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: bn
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: ডার্ক মোড
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: লাইট মোড
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang:
+        - en
+  - tags
+
+nav:
+  - হোম: index.md
+  - "00 · Introduction": 00-introduction/README.md
+  - "01 · Account ও IAM": 01-account-and-iam/README.md
+  - "02 · EC2": 02-ec2/README.md
+  - "03 · S3": 03-s3/README.md
+  - "04 · VPC ও Networking": 04-vpc-networking/README.md
+  - "05 · Databases": 05-databases/README.md
+  - "06 · Serverless": 06-serverless/README.md
+  - "07 · Containers": 07-containers/README.md
+  - "08 · Storage": 08-storage/README.md
+  - "09 · Scaling ও Load Balancing": 09-scaling-and-load-balancing/README.md
+  - "10 · Monitoring ও Logging": 10-monitoring-and-logging/README.md
+  - "11 · Security": 11-security/README.md
+  - "12 · Infrastructure as Code": 12-infrastructure-as-code/README.md
+  - "13 · CI/CD": 13-cicd/README.md
+  - "14 · Advanced Architecture": 14-advanced-architecture/README.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/hrmsway/aws-bangla-docs
